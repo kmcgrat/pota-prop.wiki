@@ -1,8 +1,19 @@
-Welcome to the pota-prop wiki!# Getting Started with POTA Prop
+# Getting Started with POTA Prop
 
 Welcome to **POTA Prop**! This guide will help you get the application up and running on your system. 
 
-Whether you want a quick plug-and-play experience or want to run/modify the code natively from the source, we've got you covered.
+## What is POTA Prop?
+
+**POTA Prop** is a premium desktop GUI application designed for amateur radio operators participating in **Parks on the Air (POTA)**. It maps live pota.app activator spots and uses real-time physics modeling to predict your **QSO Success Probability (QSO Score)**.
+
+Key features include:
+* **Live POTA Spot Synchronization**: Asynchronously fetches active spots, highlighting NEW (unhunted) parks versus already-worked references.
+* **HF/VHF Propagation & QSO Score Physics**: Models multi-layer ionospheric profiles (E, F1, F2), multi-hop ray tracing ($1E, 2E, 1F2, 2F2$, etc.), and skip-zone obliquity.
+* **Blitzortung Live Lightning Noise (QRN)**: Integrates real-time Blitzortung WebSocket stroke telemetry and NOAA NWS alerts with storm cell trajectories and estimated Time of Arrival (TOA).
+* **PSKReporter & RBN Integration**: Polls regional receiver nodes in real-time to empirically verify live RF openings.
+* **ITU-R P.372-16 Receiver Band Noise Floor**: Models diurnal Day/Night atmospheric, galactic, and man-made noise curves across 11 bands (160m to 6m).
+* **Global Interactive Heatmap**: Displays your station's real-time 100W link budget and propagation path diagrams globally using Maidenhead grid coordinates.
+* **Open-Meteo Weather**: Integrates current weather forecasts and 12-hour hourly forecast cards directly inside the dashboard.
 
 ---
 
